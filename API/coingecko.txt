@@ -1,0 +1,22 @@
+{
+  "id": "bitcoin",
+  "symbol": "btc",
+  "name": "Bitcoin",
+  "image": {
+    "thumb": "https://assets.coingecko.com/coins/images/1/small/bitcoin.png?1696501400"
+  },
+  "market_data": {
+    "current_price": {
+      "usd": 44773.932433549475,
+      ...
+    },
+    "market_cap": {
+      "usd": 901048106110.1064,
+      ...
+    },
+    "total_volume": {
+      "usd": 29896925587.268154,
+      ...
+    }
+  }
+}

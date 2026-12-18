@@ -1,0 +1,33 @@
+[
+  {
+    "date": "2026-12-18",
+    "base": "EUR",
+    "quote": "AED",
+    "rate": 3.9317
+  },
+  {
+    "date": "2026-12-18",
+    "base": "EUR",
+    "quote": "AFN",
+    "rate": 71.615
+  },
+  {
+    "date": "2026-12-18",
+    "base": "EUR",
+    "quote": "ALL",
+    "rate": 89.35
+  },
+  {
+    "date": "2026-12-18",
+    "base": "EUR",
+    "quote": "AMD",
+    "rate": 383.8
+  },
+  {
+    "date": "2026-12-18",
+    "base": "EUR",
+    "quote": "ANG",
+    "rate": 1.9163
+  },
+  "..."
+]
